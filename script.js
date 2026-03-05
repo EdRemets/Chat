@@ -54,7 +54,7 @@ async function sendMessage(name, message) {
 sendbutton.addEventListener('click', async function() {
     if (messageinput.value.length > 0 && nameinput.value.length > 0) {
         await sendMessage(nameinput.value, messageinput.value)
-        outputmessage.textContent = 'idk';
+        outputmessage.textContent = 'sent';
     }
     else {
         console.log(await getMessages());
